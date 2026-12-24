@@ -103,6 +103,6 @@ helm install my-release damfle/generic --values my-values.yaml
 - **shlink-ui** v0.1.19
 - **unsloth** v0.1.9
 
-Generated on: 2026-09-12 06:20:18 UTC
+Generated on: 2026-12-24 21:56:25 UTC
 Repository tag: r150
 Total chart packages: 65
